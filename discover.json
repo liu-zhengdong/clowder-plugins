@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "topic": "clowder-plugin",
+  "generated": "2026-12-17T04:12:18.224Z",
+  "repoCount": 1,
+  "plugins": [
+    {
+      "repo": "liu-zhengdong/clowder-plugins",
+      "repoUrl": "https://github.com/liu-zhengdong/clowder-plugins",
+      "source": "https://github.com/liu-zhengdong/clowder-plugins.git",
+      "defaultBranch": "main",
+      "owner": "liu-zhengdong",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/51485001?v=4",
+      "stars": 0,
+      "license": "",
+      "pushedAt": "2026-12-17T04:12:08Z",
+      "official": true,
+      "id": "codeagent",
+      "name": "CodeAgent",
+      "version": "1.0.0",
+      "description": "CodeAgentCLI harness over ACP with DevUC OAuth, cached model probing, and isolated accounts",
+      "author": "liu-zhengdong",
+      "kind": "cli-harness",
+      "color": "#E11D48",
+      "iconUrl": "https://raw.githubusercontent.com/liu-zhengdong/clowder-plugins/main/plugins/codeagent/assets/icon.png",
+      "subpath": "plugins/codeagent",
+      "hasHook": true,
+      "hookActions": [
+        "check_auth",
+        "probe_models",
+        "parse_account"
+      ],
+      "capabilities": [
+        "CLI 运行 (ACP)",
+        "资源库写回",
+        "多账号隔离",
+        "版本升级",
+        "猫咖主题"
+      ]
+    },
+    {
+      "repo": "liu-zhengdong/clowder-plugins",
+      "repoUrl": "https://github.com/liu-zhengdong/clowder-plugins",
+      "source": "https://github.com/liu-zhengdong/clowder-plugins.git",
+      "defaultBranch": "main",
+      "owner": "liu-zhengdong",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/51485001?v=4",
+      "stars": 0,
+      "license": "",
+      "pushedAt": "2026-12-17T04:12:08Z",
+      "official": true,
+      "id": "icode",
+      "name": "iCode",
+      "version": "1.0.0",
+      "description": "iCode (chrys) CLI harness over ACP with YAML model profiles and API provider sync",
+      "author": "liu-zhengdong",
+      "kind": "cli-harness",
+      "color": "#8B5CF6",
+      "iconUrl": "https://raw.githubusercontent.com/liu-zhengdong/clowder-plugins/main/plugins/icode/assets/icon.png",
+      "subpath": "plugins/icode",
+      "hasHook": true,
+      "hookActions": [
+        "check_auth",
+        "probe_models",
+        "read_live",
+        "write_live",
+        "parse_account",
+        "prepare_runtime",
+        "sync_providers",
+        "prepare_provider_runtime"
+      ],
+      "capabilities": [
+        "CLI 运行 (ACP)",
+        "资源库写回",
+        "API 服务商同步",
+        "版本升级",
+        "猫咖主题"
+      ]
+    },
+    {
+      "repo": "liu-zhengdong/clowder-plugins",
+      "repoUrl": "https://github.com/liu-zhengdong/clowder-plugins",
+      "source": "https://github.com/liu-zhengdong/clowder-plugins.git",
+      "defaultBranch": "main",
+      "owner": "liu-zhengdong",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/51485001?v=4",
+      "stars": 0,
+      "license": "",
+      "pushedAt": "2026-12-17T04:12:08Z",
+      "official": true,
+      "id": "relay",
+      "name": "Relay Agent",
+      "version": "1.0.0",
+      "description": "Relay Agent ACP harness (relay-acp) with W3 OAuth and config.json model discovery",
+      "author": "liu-zhengdong",
+      "kind": "cli-harness",
+      "color": "#C9A227",
+      "iconUrl": "https://raw.githubusercontent.com/liu-zhengdong/clowder-plugins/main/plugins/relay/assets/icon.png",
+      "subpath": "plugins/relay",
+      "hasHook": true,
+      "hookActions": [
+        "check_auth",
+        "probe_models",
+        "parse_account"
+      ],
+      "capabilities": [
+        "CLI 运行 (ACP)",
+        "资源库写回",
+        "多账号隔离",
+        "版本升级",
+        "猫咖主题"
+      ]
+    }
+  ]
+}
