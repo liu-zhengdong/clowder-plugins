@@ -33,7 +33,13 @@ clowder plugin check
 clowder plugin update --all
 ```
 
-Or open **Settings → Plugins** in the Clowder UI to install, toggle, check updates, update, or remove plugins with hot reload.
+Or open **Settings → Plugins** in the Clowder UI to browse discovered plugins, install, toggle, check updates, update, or remove plugins with hot reload.
+
+## Auto-Discovery (No PR Needed)
+
+Any public GitHub repository tagged with the topic **`clowder-plugin`** (containing a valid `clowder-plugin.json` at the root or a `clowder-plugins.json` collection index) is automatically discovered by Clowder-L and shown in **Settings → Plugins → Discover** and `clowder plugin discover`.
+
+The GitHub Actions workflow in this repository refreshes the pre-aggregated index on the `dist` branch (`discover.json`) every 30 minutes; Clowder clients fall back to querying GitHub Search API directly whenever the index is unavailable.
 
 ## Writing Your Own CLI Plugin
 
