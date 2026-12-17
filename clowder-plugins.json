@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "name": "Clowder Plugins",
+  "description": "Official & custom CLI harness plugins for Clowder-L (iCode, CodeAgent, Relay Agent).",
+  "plugins": [
+    {
+      "id": "icode",
+      "path": "plugins/icode",
+      "name": "iCode",
+      "description": "iCode (chrys) ACP CLI harness with YAML model profile discovery and BYOK provider sync."
+    },
+    {
+      "id": "codeagent",
+      "path": "plugins/codeagent",
+      "name": "CodeAgent",
+      "description": "CodeAgentCLI ACP harness with DevUC OAuth, enterprise model cache probing, and isolated multi-account support."
+    },
+    {
+      "id": "relay",
+      "path": "plugins/relay",
+      "name": "Relay Agent",
+      "description": "Relay Agent ACP harness (relay-acp) with W3 OAuth and config.json model discovery."
+    }
+  ]
+}
